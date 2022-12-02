@@ -1,1 +1,1 @@
-lex
+Para este proyecto, tuvimos que configurar varios chatbots. Uno de ellos fue Amazon Lex. Para configurar Amazon Lex, es necesario crear un
