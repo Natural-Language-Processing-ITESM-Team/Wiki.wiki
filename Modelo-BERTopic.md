@@ -8,7 +8,7 @@ En la ciencia de datos, específicamente en los modelos de aprendizaje es de vit
 
 Propiamente en el desarrollo del modelo, es momento de hablar de BERTopic, la cuál es una técnica de modelado de topics que permite utilizar modelos pre entrenados de HuggingFace. Esta última es una empresa estadounidense que desarrolla herramientas para crear aplicaciones utilizando el aprendizaje automático. Este framework es considerado por muchos el futuro del modelado de temas.
 
-## Algoritmo
+### Algoritmo
 
 En síntesis, el algoritmo de BERTopic funciona de la siguiente manera: 
 * Paso 1. Aprovecha las capacidades del lenguaje de modelos transformadores, es decir, por medio de embeddings comienza convirtiendo la data en representaciones vectoriales mediante el uso de un modelo transformador de oraciones. Nosotros utilizamos el modelo multilenguaje "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" de HuggingFace, ya que asigna oraciones a un espacio vectorial denso de 384 dimensiones y puede usarse para tareas como agrupación o búsqueda semántica. Más información en: [paraphrase-multilingual-MiniLM-L12-v2](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2).
