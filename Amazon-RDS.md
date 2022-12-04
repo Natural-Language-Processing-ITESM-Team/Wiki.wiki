@@ -1,12 +1,12 @@
 Para poder guardar información sobre los servicios de STT (speech to text) y TTS (text to speech), utilizamos el servicio de RDS. En este caso usamos este servicio porque puede almacenar tablas con una estructura relacional, y para hacer consultas condicionadas sobre algún servicio en específico, o sobre alguna métrica en especial combinada con algún servicio, entonces esta opción es más adecuada que una tabla en DynamoDB, por ejemplo.
 
-Este es el diagrama relacional de la base de datos que creamos en RDS. 
+### Este es el diagrama relacional de la base de datos que creamos en RDS. 
 
 ![ERDChatbots drawio](https://user-images.githubusercontent.com/113742153/205507359-fdb65ab3-4644-4407-ae38-63c6c0d0a996.png)
 
 Utilizamos el cliente de SQL en python PyMySql para hacer las inserciones, las consultas y para crear la estructura de la base de datos. 
 
-La configuración de la base de datos en la consola: 
+### La configuración de la base de datos en la consola: 
 (Se considera que ya se tiene una cuenta de AWS)
 1. Escribir en el buscador de la consola de AWS: rds; escoger Amazon RDS.
 2. Seleccionar bases de datos.
