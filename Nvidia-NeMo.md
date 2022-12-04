@@ -19,6 +19,8 @@ Para este proyecto se realizó una implementación local del servidor en un ambi
 
 ## Creación del ambiente virtual 
 
+Esta tecnología se implementó usando WSL Ubuntu versión 1
+
 En la terminal navegar hacia el directorio en el que se implementará el servicio
 
 En el directorio crear un ambiente virtual usando el siguiente comando
@@ -32,8 +34,6 @@ Activar el ambiente virtual
 #### NOTA: Los siguientes pasos deben realizarse en la carpeta con el ambiente virutal activado
 
 ## Instalación de Nvidia Nemo
-
-Para este proyecto se realizó una instalación local de la versión más reciente de Nvidia NeMo en WSL Ubuntu versión 1
 
 Desde la terminal introducimos el siguiente código
 
