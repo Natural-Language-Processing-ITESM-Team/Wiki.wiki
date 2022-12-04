@@ -120,4 +120,4 @@ if __name__ == '__main__':
 
 ![image](https://user-images.githubusercontent.com/79871977/205514050-c85a9f09-8e90-4e77-96db-0217bd25de53.png)
 
-Ingresa a este link ara acceder al archivo implementado en este proyecto.
+Ingresa a este [link](https://github.com/Natural-Language-Processing-ITESM-Team/NvidiaNeMo/blob/main/nvidia_nemo_server.py) para acceder al archivo implementado en este proyecto.
