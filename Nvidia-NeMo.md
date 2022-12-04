@@ -2,7 +2,7 @@ _Autor: Eduardo Acosta Hernández_
 
 Nvidia NeMo es un framework para hacer uso de herramientas de Automatic Speech Recognition, Natural Language Processing y Text To Speech, por lo tanto para hacer uso de estas herramientas en la nube, se debe de implementar un servidor que haga la transcripción de audio y regrese texto.
 
-En esta página se mostrarán los pasos para instalar Nvidia NeMo, implementar el Servidor, así como la función básica de transcripción usando un modelo STT.
+En esta página se mostrarán los pasos para instalar Nvidia NeMo, implementar el Servidor, así como la función de transcripción usando un modelo STT.
 
 Para este proyecto se realizó una implementación local del servidor en un ambiente virtual, usando la versión más reciente de Nvidia NeMo en WSL Ubuntu versión 1
 
