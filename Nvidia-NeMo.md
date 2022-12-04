@@ -67,21 +67,21 @@ pip install wget
 ```
 ## Crear un script de python en cualquier IDE
 1. Importamos librerías y paquetes
-```
+```python
 from flask import Flask, request, jsonify
 import nemo.collections.asr as 
 import wget
 from os import remove
 ```
 2. Creamos el servidor y una ruta con el método post
-```
+```python
 nemo_server = Flask(__name__)
 @nemo_server.route("/Nvidia",methods=["POST"])
 
 ```
 3. Creamos la función de transcripción en la ruta
 
-```
+```python
 def Nvidia():
     #Hacemos el request del json
     contenido = request.json
