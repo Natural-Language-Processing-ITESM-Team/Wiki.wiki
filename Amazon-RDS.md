@@ -20,7 +20,7 @@ La configuración de la base de datos en la consola:
 <img width="773" alt="Screen Shot 2022-12-04 at 12 02 10" src="https://user-images.githubusercontent.com/113742153/205507525-8485d30c-51a1-4932-85a3-aabbf4a24800.png">
 
 6. Asignar identificador a base de datos.
-7. Escribir nombre de usuario y contraseña
+7. Escribir nombre de usuario y contraseña.
 
 8. Permitir acceso público.
 <img width="777" alt="Screen Shot 2022-12-04 at 12 04 16" src="https://user-images.githubusercontent.com/113742153/205507631-e95534c9-5339-4ba2-9c61-7aa57c8d14f0.png">
@@ -28,3 +28,4 @@ La configuración de la base de datos en la consola:
 9. Habilitar autenticación por contraseña.
 <img width="766" alt="Screen Shot 2022-12-04 at 12 04 32" src="https://user-images.githubusercontent.com/113742153/205507645-87bb4d30-fff5-4770-acea-d2a4ab807dac.png">
 
+10. Crear.
