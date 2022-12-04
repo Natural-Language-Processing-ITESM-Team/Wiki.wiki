@@ -56,9 +56,53 @@ Para más información se puede acceder al [repositorio oficial de Nvidia NeMo](
 ## Servidor
 En este apartado se mostrarán los pasos para implementar el servidor así como la función de transcripción
 
-Una vez realizados los pasos anteriores creamos un ambiente virtual (virtual environment)
-`python3 -m venv venv`
+## Instalación Flask y wget
 
+Se usará la librería Flask para levantar el servidor y wget para descargar los audios desde un bucket S3
 
+```
+pip install Flask
+pip install wget
 
+```
+## Crear un script de python en cualquier IDE
+1. Importamos librerías y paquetes
+```
+from flask import Flask, request, jsonify
+import nemo.collections.asr as 
+import wget
+from os import remove
+```
+1. Creamos el servidor y una ruta con el método post
+```
+nemo_server = Flask(__name__)
+@nemo_server.route("/Nvidia",methods=["POST"])
+
+```
+2. Creamos la función de transcripción en la ruta
+
+```
+def Nvidia():
+    contenido = request.json
+    url=contenido["data"]["audio_response_link"]
+    filename=wget.download(url)
+    quartznet=nemo_asr.models.EncDecCTCModelBPE.from_pretrained(model_name="stt_enes_conformer_ctc_large_codesw")
+    files=[filename]
+    raw_text = ''
+    print("test")
+    for fname,transcription in zip(files,quartznet.transcribe(paths2audio_files=files)):
+        raw_text=transcription
+    print(f"Raw text: {raw_text}")
+    print(f"Type: {type(raw_text)}")
+    remove(filename)
+    return jsonify({"transcripcion":raw_text})
+```
+3. Levantar y activar el servidor
+```
+if __name__ == '__main__':
+    nemo_server.run(debug=False,host='0.0.0.0',port='8080')
+```
+4. En terminal ejecutar el archivo.py y se mostrará lo siguiente en terminal
+
+![image](https://user-images.githubusercontent.com/79871977/205514050-c85a9f09-8e90-4e77-96db-0217bd25de53.png)
 
