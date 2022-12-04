@@ -12,15 +12,29 @@
 ![df2](https://user-images.githubusercontent.com/96556497/205473394-59f08ae4-da7b-4037-bd63-4627d45fc866.PNG)
 
 * Finalmente para hacerle peticiones a la API por medio de python se debe instalar la librería **pip install google-cloud-dialogflow**.
-* Se debe crear un entorno con las claves de la cuenta de servicio previamente creada.
-* A continuación se muestr el código de ejemplo utilizado.
+* Se debe crear un entorno con las claves de la cuenta de servicio previamente creada utilzando el JSON que se proporciona.
 
-![df3](https://user-images.githubusercontent.com/96556497/205473524-16e1e441-05c8-4525-b425-c4a872896048.PNG)
 
 [Fuentes](https://cloud.google.com/dialogflow/cx/docs/quick/api?hl=es)
 
 # Speech to text
 ### Es necesario tener una cuenta en google cloud
+* Para usar los servicios que proporciona Google Cloud, debes crear un proyecto utilizando la consola de google cloud.
+* Debes habilitar la API de Speech to text en tu proyecto.
+* Debes configurar la autenticación con una cuenta de servicio en donde habilites el uso de la API de Speech to text.
+* Debes instalar la librería **pip3 install --user --upgrade google-cloud-speech**
+* Se debe crear un entorno con las claves de la cuenta de servicio previamente creada utilzando el JSON que se proporciona.
+* Puedes elegir entre diferentes idiomas.
+
+[Fuentes](https://codelabs.developers.google.com/codelabs/cloud-speech-text-python3#6)
 
 # Text to speech
 ### Es necesario tener una cuenta en google cloud
+* Para usar los servicios que proporciona Google Cloud, debes crear un proyecto utilizando la consola de google cloud.
+* Debes habilitar la API de Text to speech en tu proyecto.
+* Debes configurar la autenticación con una cuenta de servicio en donde habilites el uso de la API de Text to speech.
+* Debes instalar la librería **google-cloud-texttospeech 2.12.3**
+* Se debe crear un entorno con las claves de la cuenta de servicio previamente creada utilzando el JSON que se proporciona.
+* Puedes elegir entre diferentes idiomas y voces.
+
+[Fuentes](https://cloud.google.com/text-to-speech/docs/libraries)
