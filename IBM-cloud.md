@@ -11,6 +11,9 @@
 
 * En esta misma sección puedes configurar el bot para cambiar a otra acción o darle opciones al usuario limitadas al responder para guiarlo en la conversación.
 
+![watson1](https://user-images.githubusercontent.com/96556497/205513215-8a009ad0-7abf-4570-a709-070bb4dfce73.PNG)
+
+
 # Text to speech
 ### Se necesita tener una cuenta de IBM Cloud.
 * 
