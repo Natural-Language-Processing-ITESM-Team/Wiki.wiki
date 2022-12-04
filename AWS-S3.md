@@ -5,3 +5,4 @@ Desde el programa, hacemos descargas, subidas y eliminaciones de archivos de aud
 1. Escribir en el buscador de la consola de AWS: s3; escoger Amazon S3.
 2. Crear bucket.
 3. Asignar un nombre
+4. Crear bucket.
