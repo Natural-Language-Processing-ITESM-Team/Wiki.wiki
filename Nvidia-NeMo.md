@@ -5,8 +5,16 @@
   Se puede acceder al sitio oficial de Python para [descargar](https://www.python.org/downloads/)
 * Pytorch 1.8.1 o superior
 
-  Se puede acceder al sitio oficial de Pytorch para[descargar](https://pytorch.org/get-started/locally/)
+  Se puede acceder al sitio oficial de Pytorch para [descargar](https://pytorch.org/get-started/locally/)
 
 * Tarjeta gráfica Nvidia
 
 ## Instalación Nvidia Nemo
+
+Para este proyecto se realizó una instalación local de la versión más reciente de Nvidia NeMo
+
+```apt-get update && apt-get install -y libsndfile1 ffmpeg
+pip install Cython
+pip install nemo_toolkit['all']```
+
+Para más información se puede acceder al [repositorio oficial de Nvidia NeMo](https://github.com/NVIDIA/NeMo)
