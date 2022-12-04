@@ -1,4 +1,4 @@
-#### _Autor: Eduardo Acosta Hernández_
+_Autor: Eduardo Acosta Hernández_
 ## Requerimientos
 * Python 3.6 o superior
 
