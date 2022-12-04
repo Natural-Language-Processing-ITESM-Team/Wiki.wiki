@@ -28,4 +28,4 @@ La configuración de la base de datos en la consola:
 9. Habilitar autenticación por contraseña.
 <img width="766" alt="Screen Shot 2022-12-04 at 12 04 32" src="https://user-images.githubusercontent.com/113742153/205507645-87bb4d30-fff5-4770-acea-d2a4ab807dac.png">
 
-10. Crear.
+10. Crear base de datos.
