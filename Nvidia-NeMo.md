@@ -15,6 +15,7 @@ Para este proyecto se realizó una instalación local de la versión más recien
 
 ```apt-get update && apt-get install -y libsndfile1 ffmpeg
 pip install Cython
-pip install nemo_toolkit['all']```
+pip install nemo_toolkit['all']
+```
 
 Para más información se puede acceder al [repositorio oficial de Nvidia NeMo](https://github.com/NVIDIA/NeMo)
