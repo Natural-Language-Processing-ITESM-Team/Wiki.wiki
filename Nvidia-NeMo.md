@@ -73,13 +73,13 @@ import nemo.collections.asr as
 import wget
 from os import remove
 ```
-1. Creamos el servidor y una ruta con el método post
+2. Creamos el servidor y una ruta con el método post
 ```
 nemo_server = Flask(__name__)
 @nemo_server.route("/Nvidia",methods=["POST"])
 
 ```
-2. Creamos la función de transcripción en la ruta
+3. Creamos la función de transcripción en la ruta
 
 ```
 def Nvidia():
@@ -97,12 +97,13 @@ def Nvidia():
     remove(filename)
     return jsonify({"transcripcion":raw_text})
 ```
-3. Levantar y activar el servidor
+4. Levantar y activar el servidor
 ```
 if __name__ == '__main__':
     nemo_server.run(debug=False,host='0.0.0.0',port='8080')
 ```
-4. En terminal ejecutar el archivo.py y se mostrará lo siguiente en terminal
+5. En terminal ejecutar el archivo.py y se mostrará lo siguiente en terminal
 
 ![image](https://user-images.githubusercontent.com/79871977/205514050-c85a9f09-8e90-4e77-96db-0217bd25de53.png)
 
+Ingresa a este link ara acceder al archivo implementado en este proyecto.
