@@ -5,4 +5,5 @@ Para guardar los topics sobre los cuales están hablando diferentes clientes con
 2. Crear una tabla.
 3. Asignar nombre.
 4. Como llave de partición, tenemos un id del cliente: clientID que es de tipo string.
+5. Crear tabla.
 
