@@ -16,8 +16,14 @@
 
 # Text to speech
 ### Se necesita tener una cuenta de IBM Cloud.
-* 
+* Se debe crear un nuevo servicio de tipo Text to speech
+* Al crear nuestro servicio se generarán las claves de nuestro respectivo recurso para usarlas más adelante.
+* Se debe instalar la librería **pip install --upgrade "ibm-watson>=6.1.0"**
+* Puedes ver la documentación en el siguiente [link](https://cloud.ibm.com/apidocs/text-to-speech?code=python)
 
 # Speech to text
 ### Se necesita tener una cuenta de IBM Cloud.
-*
+* Se debe crear un nuevo servicio de tipo Speech to text.
+* Al crear nuestro servicio se generarán las claves de nuestro respectivo recurso para usarlas más adelante.
+* Se debe instalar la librería **pip install --upgrade "ibm-watson>=6.1.0"**
+* Puedes ver la documentación en el siguiente [link](https://cloud.ibm.com/apidocs/speech-to-text?code=python)
