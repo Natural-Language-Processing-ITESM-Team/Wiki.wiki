@@ -17,3 +17,4 @@ En síntesis, el algoritmo de BERTopic funciona de la siguiente manera:
 
 * Paso 5. Se calculan las palabras más representativas de cada topic con ayuda de un procedimiento TF-IDF basado en clases.
 
+Finalmente, es importante decir que nosotros forzamos al algoritmo a obtener 5 topics, puesto que contamos con 5 motores de NLP. Si deseas saber más del funcionamiento de BERTopic o detalles de su implementación, aquí te dejamos el link a su documentación: [BERTopic](https://maartengr.github.io/BERTopic/index.html).
