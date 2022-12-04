@@ -11,7 +11,9 @@ _Autor: Eduardo Acosta Hernández_
 
 ## Instalación Nvidia Nemo
 
-Para este proyecto se realizó una instalación local de la versión más reciente de Nvidia NeMo
+Para este proyecto se realizó una instalación local de la versión más reciente de Nvidia NeMo en WSL Ubuntu versión 1
+
+Desde la terminal introducimos el siguiente código
 
 ```
 apt-get update && apt-get install -y libsndfile1 ffmpeg
