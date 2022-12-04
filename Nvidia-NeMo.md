@@ -19,8 +19,6 @@ Para este proyecto se realizó una implementación local del servidor en un ambi
 
 ## Creación del ambiente virtual 
 
-Esta tecnología se implementó usando WSL Ubuntu versión 1
-
 En la terminal navegar hacia el directorio en el que se implementará el servicio
 
 En el directorio crear un ambiente virtual usando el siguiente comando
