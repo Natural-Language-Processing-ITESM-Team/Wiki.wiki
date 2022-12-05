@@ -1,2 +1,23 @@
-Whatsapp API
-Messenger API
+# Meta API
+Para hacer uso de las distintas APIs que ofrece Meta, es necesario crear una cuenta de desarollador en https://developers.facebook.com/ . Se puede usar una cuenta de facebook ya existente.
+
+En la [página de Meta para desarrolladores](https://developers.facebook.com/), en el apartado de mis apps, se encuentra la principal interfaz para configurar y administrar las distintas APIs que ofrece Meta. Para hacer uso de cualquier servicio es necesario crear una App.
+.  Algunos servicios se pueden configurar inmediatamente, otros necesitan someterse a revisión antes de operar.
+
+## Whatsapp API
+En el panel general de la App, hay un menu en el lado izquierdo dónde se encuentra se puede seleccionar un menú desplegable de WhatsApp con las opciones:
+- Inicio rápido: Introducción y [documentación](https://developers.facebook.com/docs/whatsapp/cloud-api/) de la API.
+- Primeros pasos: Configuración mínima para usar el servicio.
+- Configuración: Configurar Webhook y administrar los números de teléfono.
+Si desea probar la API ya funcionando en su totalidad, puede seguir la guía especificada en primeros pasos. Se le asignará un número de prueba dónde podrá intercambiar mensajes con máximo 5 contactos de WhatsApp.
+### Enviar mensajes
+Para enviar un mensaje, si usted cuenta con un número de prueba, debe dar de alta el número destino en el apartado de Primeros pasos. Si por el contrario, usted ya registró un número real (Apartado de Configuración), puede tanto iniciar una conversación como contestar a un remitente. Estas dos acciones se cotizan de forma distinta, si usted cuenta con un número de prueba, puede tener conversaciones ilimitadas e iniciar conversaciones con los 5 números que usted registre en Primeros pasos. Si usted cuenta con un número real, existen distintos planes. Meta ofrece **1,000 conversaciones gratuitas** al mes para cada proyecto, dónde se **conteste un mensaje previo de un usuario de WhatsApp**, lo que se considera una conversación **iniciada por el usuario**. Para ver más información sobre el tema, revise la [documentación de WhatsApp Business Cloud](https://developers.facebook.com/docs/whatsapp/cloud-api/).
+
+Una vez que tenga un número, puede realizar una solicitud POST a la API Graph de Meta, dónde usted debe especificar el identificador de su número de teléfono (se puede consultar en Primeros pasos) e información sobre el mensaje, contacto y plataforma a través de la cuál desea enviar el mensaje, que en este caso sería WhatsApp. Esta información se manda a través de un JSON en el cuerpo de la solicitud. Véase un ejemplo con **curl** en el paso 2 de Primeros Pasos o también puede consultar la estructura de la solicitud en la documentación de la API, en la [guía de envío de mensajes](https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-messages).
+### Recibir notificación de mensajes entrantes
+Para recibir una notificación cada que le llega un mensaje a su número de WhatsApp Business, usted debe configurar un Webhook, que en otras palabras se refiera a configurar un servidor backend que reciba solicitudes **HTTPS** tipo GET y POST por una ruta específica. Cabe recalcar que su servidor debe ser capaz de responder solicitudes **HTTPS**, de lo contrario no podrá recibir notificaciones de un mensajes entrante.
+Para configurar el Webhook de la API de WhatsApp por favor siga la guía que se encuentra en el [apartado de configuración de Webhooks](https://developers.facebook.com/docs/whatsapp/cloud-api/guides/set-up-webhooks) en la documentación de la API. Se le pedirá primero contestar una solicitud HTTPS tipo GET para validar el Webhook, posteriormente le llegarán múltiples solicitudes POST a la misma ruta cada que su número reciba un mensaje.
+
+
+## Messenger API
+La API de Messenger funciona de forma similar a la de WhatsApp. Para hacer uso de esta API usted debe crear una página en Facebook, la cuál recibirá y contestará a los mensajes que le manden los usuarios. Usted debe hacer solicitar una revisión a Meta si desea utilizar esta API con cualquier usuario de Facebook, de lo contrario únicamente podrá chatear con los perfiles de usuarios de Facebook que **tengan un rol en la app**, esto es, usuarios registrados manualmente en el panel general de Meta for Developers. Para realizar la revisión, le será solicitado un documento de privacidad que explique a detalle el uso que usted le dará a la información que recopile por este medio, entre otros datos. Usted puede realizar la solicitud en el menú izquierd o del panel general de Meta for Developers > Revisión de la App > Solicitudes.
